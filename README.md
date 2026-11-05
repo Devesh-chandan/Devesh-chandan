@@ -67,8 +67,8 @@
 ### Backend & Database
 <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mongodb,postgres,prisma,redis,mysql&theme=dark" />
 
-### AI, ML & Computer Vision
-<img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" />
+### AIML
+<img src="https://skillicons.dev/icons?i=py&theme=dark" />
 
 ### IoT & Embedded
 <img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" />
