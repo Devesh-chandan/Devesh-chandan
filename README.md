@@ -18,20 +18,28 @@
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://leetcode.com/u/Devesh_chandan/" target="_blank">
-    <img src="https://api.iconify.design/simple-icons:leetcode.svg?color=%23f99f1b" alt="LeetCode" width="50" height="50" style="background: #121212; padding: 10px; border-radius: 12px; box-sizing: border-box; vertical-align: middle;" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.geeksforgeeks.org/profile/creav5x0" target="_blank">
-    <img src="https://api.iconify.design/simple-icons:geeksforgeeks.svg?color=%23298d46" alt="GeeksforGeeks" width="50" height="50" style="background: #121212; padding: 10px; border-radius: 12px; box-sizing: border-box; vertical-align: middle;" />
+  <img
+  src="https://cdn.simpleicons.org/leetcode/FFA116"
+  alt="LeetCode"
+  width="50"
+  height="50"
+/>
   </a>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://discord.gg/devesh_chandan123" target="_blank">
     <img src="https://skillicons.dev/icons?i=discord" alt="Discord" />
   </a>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Devesh-chandan" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" alt="Portfolio" />
-  </a>
+ <a href="https://www.deveshchandan.me/" target="_blank" rel="noopener noreferrer">
+  <img
+    src="https://www.deveshchandan.me/favicon.ico"
+    alt="Portfolio"
+    width="50"
+    height="50"
+    style="background: #121212; padding: 8px; border-radius: 12px; box-sizing: border-box; vertical-align: middle;"
+  />
+</a>
+
 </p>
   </p> 
 </div>
