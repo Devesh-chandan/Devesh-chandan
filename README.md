@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./developer-setup.svg" width="100%" alt="Developer Setup"/>
+  <img src="./developer-setup (1).svg" width="100%" alt="Developer Setup"/>
 </div>
 <p align="center">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=deveshc1012@gmail.com" target="_blank">
